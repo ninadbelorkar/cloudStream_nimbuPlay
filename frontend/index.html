@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CloudStream | Instant Gaming</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00e5ff",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0B132B",
+                        "surface-dark": "#1C1C24",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 z-50 glass border-b border-primary/10 px-4 md:px-8 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 group" href="#">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">grid_view</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-slate-100">CloudStream</span>
+</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-slate-400 hover:text-primary transition-colors" href="#">Games</a>
+<a class="text-sm font-medium text-slate-400 hover:text-primary transition-colors" href="#">Library</a>
+<a class="text-sm font-medium text-slate-400 hover:text-primary transition-colors" href="#">Pricing</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center bg-surface-dark border border-primary/10 rounded-lg px-3 py-1.5">
+<span class="material-symbols-outlined text-slate-400 text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-slate-100 placeholder:text-slate-500 w-40 lg:w-64" placeholder="Search games..." type="text"/>
+</div>
+<a class="bg-primary hover:bg-primary/90 text-background-dark px-6 py-2 rounded-lg font-bold text-sm transition-all shadow-[0_0_15px_rgba(0,229,255,0.3)]" href="login.html">
+                    Login
+                </a>
+</div>
+</div>
+</nav>
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative hero-gradient pt-20 pb-16 px-4">
+<div class="max-w-5xl mx-auto text-center flex flex-col items-center gap-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold tracking-widest uppercase mb-4">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                    Next-Gen Cloud Infrastructure
+                </div>
+<h1 class="text-5xl md:text-7xl font-black text-slate-100 leading-[1.1] tracking-tight">
+                    Play Any Game <span class="text-primary">Instantly.</span>
+</h1>
+<p class="text-lg md:text-xl text-slate-400 max-w-2xl leading-relaxed">
+                    Experience high-performance gaming on any device with no downloads or expensive hardware. Just pure, low-latency performance.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<button class="bg-primary hover:bg-primary/90 text-background-dark px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-[0_0_30px_rgba(0,229,255,0.2)]">
+                        Start Playing Free
+                    </button>
+<button class="glass text-slate-100 px-8 py-4 rounded-xl font-bold text-lg border border-slate-700 hover:bg-slate-800 transition-all">
+                        View Pricing
+                    </button>
+</div>
+</div>
+</section>
+<!-- Game Library Section -->
+<section class="max-w-7xl mx-auto px-4 py-16">
+<div class="flex items-center justify-between mb-10">
+<div>
+<h2 class="text-3xl font-bold text-slate-100">Popular Games</h2>
+<p class="text-slate-400 mt-1">Jump straight into the action</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 rounded-lg glass text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+<button class="p-2 rounded-lg glass text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">sort</span>
+</button>
+</div>
+</div>
+<!-- CSS Grid for 7 cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Card 1: Chess -->
+<div class="group glass rounded-xl overflow-hidden glow-hover transition-all flex flex-col">
+<div class="aspect-video relative overflow-hidden bg-slate-800">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-6xl">extension</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80" data-alt="Close up of a wooden chess set" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZn1eQ5wEyYh8Q3nSZ2JLjAJjSClOl1uXPOeG_j4ttp-uFFwIj_kce0eOMr8Hr0vNvD0l3DjssslACrqXNBv0uIL8gQKBnqIeo0jDlsozCOTBQZV8Ki9AMYB_p-VdHqGOWUcZQVC5uYcaMpAgNzhOs_AvNyYLX_vdmnybK9Xmd5lv1fcIpCPxENvjpZ-280Tn47u6aDezm-LMEhG76XdeYoBWYk3FtzKaMIQeQrTp16RYedvoh6hEtTYrFM37JaZqJNM6QpcP4zg"/>
+</div>
+<div class="p-5 flex flex-col flex-grow gap-4">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2 inline-block">Strategy</span>
+<h3 class="text-xl font-bold text-slate-100">Chess</h3>
+</div>
+<a class="mt-auto w-full py-2.5 rounded-lg bg-surface-dark border border-primary/20 text-primary font-bold text-sm text-center hover:bg-primary hover:text-background-dark transition-all" href="stream.html?game=Chess">
+                            Play Now
+                        </a>
+</div>
+</div>
+<!-- Card 2: OpenArena -->
+<div class="group glass rounded-xl overflow-hidden glow-hover transition-all flex flex-col">
+<div class="aspect-video relative overflow-hidden bg-slate-800">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-6xl">target</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80" data-alt="Vibrant futuristic first person shooter arena" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvTArT6i1e8rUAAfZYKTfC502hlq091akjdViYnCm6ZK9pwf6WWKE02OrnMcUrVSpAo-pUaDOkQAlxfTR81ASYkWF4kIYKXO8037Pl6Qv9Zmc6PhaFYS9JDvTx2YRhLGLrDsbWmDHUETXhSJ39cmq0oNlRvrtkhV3ebqYsxAHDmRQ5y6lj2ye8NUXk6huHiyYXO0Z5lP6-M6mNQWZ5lTqm_tLaAX_NFiSW781mIWXYjKSnTU-J54VyTEQDnBXvqtYPuS0PYFHCCw"/>
+</div>
+<div class="p-5 flex flex-col flex-grow gap-4">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2 inline-block">FPS</span>
+<h3 class="text-xl font-bold text-slate-100">OpenArena</h3>
+</div>
+<a class="mt-auto w-full py-2.5 rounded-lg bg-surface-dark border border-primary/20 text-primary font-bold text-sm text-center hover:bg-primary hover:text-background-dark transition-all" href="stream.html?game=OpenArena">
+                            Play Now
+                        </a>
+</div>
+</div>
+<!-- Card 3: SuperTuxKart -->
+<div class="group glass rounded-xl overflow-hidden glow-hover transition-all flex flex-col">
+<div class="aspect-video relative overflow-hidden bg-slate-800">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-6xl">directions_car</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80" data-alt="Action packed arcade racing game scene" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdeLQcq3rrfnAUAum8YBqM5Wz9k_2yYqwvIoaWo_iZ80nb7F_VVrCrvFP01Fuij1bEl4JrFIIOlhjlrFvaL0wNj0IEyVBX1Ysrl0mJHkvTQLLNBgjfqTobvtE2oupvHyn4BKylhDP-c1iDvm6vEQc_8hZVkWn5V5u4AhFerJ-8iwQ5IOmCSGgE5iJH0rQ0vff0uttxCjWJupNCxP6WkfKUUcKc3wKQS1XLCqLXmLAy3NhLERzkU87usnqRVwc0SlE0yOoWAMZB6Q"/>
+</div>
+<div class="p-5 flex flex-col flex-grow gap-4">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2 inline-block">Racing</span>
+<h3 class="text-xl font-bold text-slate-100">SuperTuxKart</h3>
+</div>
+<a class="mt-auto w-full py-2.5 rounded-lg bg-surface-dark border border-primary/20 text-primary font-bold text-sm text-center hover:bg-primary hover:text-background-dark transition-all" href="stream.html?game=SuperTuxKart">
+                            Play Now
+                        </a>
+</div>
+</div>
+<!-- Card 4: Minetest -->
+<div class="group glass rounded-xl overflow-hidden glow-hover transition-all flex flex-col">
+<div class="aspect-video relative overflow-hidden bg-slate-800">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-6xl">layers</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80" data-alt="Blocky stylized sandbox world landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApqLSgfDoo9_qTpNFGGEH1LQmz3UeHhywZLfYzXTda-cKGapiW5Z0_UZFRmfvyjU7Ebf4ml3Up2gNX8JoiLjqJOPVC_479rw0hmmk30MtKuxXqC5WgAoIummIylz1OKR6zSpz6h1dqchBFjr0KACirtKSXwNYDztg9Iav9aYqqVFobBoxmtMIBM4OrvBG-vmE-I8aHvgzT_rmIETgaSrxKIMo_wso91-He7qeba4GooYVeA-lo46SjKtur0oMxXrp7EDwkd3AMTg"/>
+</div>
+<div class="p-5 flex flex-col flex-grow gap-4">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2 inline-block">Sandbox</span>
+<h3 class="text-xl font-bold text-slate-100">Minetest</h3>
+</div>
+<a class="mt-auto w-full py-2.5 rounded-lg bg-surface-dark border border-primary/20 text-primary font-bold text-sm text-center hover:bg-primary hover:text-background-dark transition-all" href="stream.html?game=Minetest">
+                            Play Now
+                        </a>
+</div>
+</div>
+<!-- Card 5: FreeCiv -->
+<div class="group glass rounded-xl overflow-hidden glow-hover transition-all flex flex-col">
+<div class="aspect-video relative overflow-hidden bg-slate-800">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-6xl">public</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80" data-alt="World map strategy game interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTmJ6N3JD82UF6oPoLJJpdfv5OPetqTF5qu8PcY8TCp-Ier7WripZjX0WWPd_OcNPZpbgnG09tjlgWm_2d3iJImemH6k4umc-Zm8RfBME8sXhyfvb5KQJaFVO8GmWJ5w2wwSRlkOWSipy97YRgDv-Vm1Mq1K-ImPe12PEEiT-IQ8bE0nu_q5lIlPhv7hhNjgGByJhnNNGGpPsyr5SV415mtqjex87h8tkkVujlzZkAlu5KxuEBi-M3Vh9nHvhgErIA2w_yinvVKQ"/>
+</div>
+<div class="p-5 flex flex-col flex-grow gap-4">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2 inline-block">Strategy</span>
+<h3 class="text-xl font-bold text-slate-100">FreeCiv</h3>
+</div>
+<a class="mt-auto w-full py-2.5 rounded-lg bg-surface-dark border border-primary/20 text-primary font-bold text-sm text-center hover:bg-primary hover:text-background-dark transition-all" href="stream.html?game=FreeCiv">
+                            Play Now
+                        </a>
+</div>
+</div>
+<!-- Card 6: Xonotic -->
+<div class="group glass rounded-xl overflow-hidden glow-hover transition-all flex flex-col">
+<div class="aspect-video relative overflow-hidden bg-slate-800">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-6xl">bolt</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80" data-alt="High speed neon combat effects" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoCCx-1p6yVYpk3Ltqi2eGF3ydL5nqJ3gFeGKT-HISRcBm_QyfHa7GlP9WdiprztGf4BjPN9Nqf5Aw8YYUzPbJWrTYnvK4w3MeKHl56bjeasaIcPBd5xkfyUm3d8AS5_nDSuSncpci6j9VLCS8vbapEPDYWtvbc3oCrVUh-jm425aAPcrQIWzAb3LfDRvaSxBh9iBn6ocW-HrKZmtv-imjfJOMzV_KYtHPb5ZDaBt7lgMxuny15uEiiqGhPfK2438G7p4xqCxtfA"/>
+</div>
+<div class="p-5 flex flex-col flex-grow gap-4">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2 inline-block">FPS</span>
+<h3 class="text-xl font-bold text-slate-100">Xonotic</h3>
+</div>
+<a class="mt-auto w-full py-2.5 rounded-lg bg-surface-dark border border-primary/20 text-primary font-bold text-sm text-center hover:bg-primary hover:text-background-dark transition-all" href="stream.html?game=Xonotic">
+                            Play Now
+                        </a>
+</div>
+</div>
+<!-- Card 7: Battle for Wesnoth -->
+<div class="group glass rounded-xl overflow-hidden glow-hover transition-all flex flex-col">
+<div class="aspect-video relative overflow-hidden bg-slate-800">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-6xl">swords</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80" data-alt="Fantasy battlefield with medieval units" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-2w7Dwh7rmFp4tMuisT1ub2R_2gK1TwfBztlzLpcSOn7LH6OqY5OMAShgGNlMg-l24UmbFOMGAaPKHmzvTbvxOAaMFmw_3_Cs_IgAd7GPa1qlWaqztFNyJZFkBlRF0XCQjNIkZMc5DGfkBQ-AZqJCdgs8vcCVSKSsLI4ngusXhrEMMjnqyMkKTeDoeiBpoeBA5d8ityJ0e6pKKcPBJOu6scx-trTZaI0Xw8mDi3gfXKJSo6kKo0csTsOy7bhuQvIjCHde5r7BCg"/>
+</div>
+<div class="p-5 flex flex-col flex-grow gap-4">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-full mb-2 inline-block">Strategy</span>
+<h3 class="text-xl font-bold text-slate-100">Battle for Wesnoth</h3>
+</div>
+<a class="mt-auto w-full py-2.5 rounded-lg bg-surface-dark border border-primary/20 text-primary font-bold text-sm text-center hover:bg-primary hover:text-background-dark transition-all" href="stream.html?game=BattleForWesnoth">
+                            Play Now
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Mini Section -->
+<section class="max-w-7xl mx-auto px-4 pb-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glass p-8 rounded-2xl flex flex-col items-center text-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<h4 class="text-xl font-bold text-slate-100">Low Latency</h4>
+<p class="text-slate-400 text-sm">Fiber-optic backbone ensures sub-20ms ping for competitive gaming.</p>
+</div>
+<div class="glass p-8 rounded-2xl flex flex-col items-center text-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">devices</span>
+</div>
+<h4 class="text-xl font-bold text-slate-100">Cross-Platform</h4>
+<p class="text-slate-400 text-sm">Play on mobile, tablet, or browser without installing anything.</p>
+</div>
+<div class="glass p-8 rounded-2xl flex flex-col items-center text-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">hd</span>
+</div>
+<h4 class="text-xl font-bold text-slate-100">4K Streaming</h4>
+<p class="text-slate-400 text-sm">Experience stunning 4K visuals at 60FPS on supported connections.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-primary/10 bg-surface-dark py-12 px-4">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">grid_view</span>
+<span class="text-lg font-bold text-slate-100 tracking-tight">CloudStream</span>
+</div>
+<div class="flex gap-8 text-sm text-slate-500">
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Support</a>
+<a class="hover:text-primary transition-colors" href="#">API</a>
+</div>
+<div class="text-sm text-slate-500">
+                © 2024 CloudStream Inc. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

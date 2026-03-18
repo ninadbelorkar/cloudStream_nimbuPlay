@@ -1,0 +1,23 @@
+# Stitch & AI tools
+.stitch/
+.agent/
+.agents/
+.gemini/
+skills/
+stitch-skills/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDES
+.vscode/
+.idea/
+
+# Node (in case of future use)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
